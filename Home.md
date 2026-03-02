@@ -5,7 +5,7 @@ Welcome to the official documentation for **VirtualChest**, the professional vir
 ---
 
 ### 🚀 Quick Start
-*   **[Installation Guide](https://github.com/virtualchest/instalation.md)**: Learn how to set up VirtualChest on your server.
+*   **[Installation Guide](https://github.com/virtualchest/wiki/instalation.md)**: Learn how to set up VirtualChest on your server.
 *   **[Commands & Permissions](https://github.com)**: Detailed list of all administrative and player actions.
 *   **[Configuration](https://github.com)**: How to customize limits, languages, and messages.
 
