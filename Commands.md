@@ -6,9 +6,9 @@ Manage your VirtualChest with these easy-to-use commands and permission nodes.
 
 | Command | Description | Permission |
 | :--- | :--- | :--- |
-| `/pv <id>` | Opens a specific virtual chest. | `virtualchest.pv.<id>` |
+| `/pv <id>` | Opens a specific number of virtual chests. | `virtualchest.<id>` |
 
-> **Example:** To allow a player to open chest #1, give them `virtualchest.pv.1`.
+> **Example:** To allow a player to open 10 chests, give them `virtualchest.10`.
 
 ---
 
@@ -22,7 +22,7 @@ Manage your VirtualChest with these easy-to-use commands and permission nodes.
 ---
 
 ### 🗝️ Permission Summary
-* **`virtualchest.pv.*`**: Grants access to ALL virtual chests (use with caution).
+* **`virtualchest.*`**: Grants access to ALL virtual chests (use with caution).
 * **`virtualchest.admin`**: Grants access to all administrative features and reload commands.
 
 [← Back to Home](Home)
